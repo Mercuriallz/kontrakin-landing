@@ -1,0 +1,52 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ae9a8b;
+  color: #241c15;
+}
+
+::selection {
+  background-color: #ee9420;
+  color: #241c15;
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #ee9420;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* shared dot-grid background, used behind hero + final CTA */
+.dot-grid {
+  background-image: radial-gradient(rgba(36, 28, 21, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* shared glass card surface, tuned for the light taupe body */
+.glass {
+  background: rgba(250, 247, 244, 0.7);
+  border: 1px solid rgba(36, 28, 21, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

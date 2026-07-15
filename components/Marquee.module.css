@@ -1,0 +1,32 @@
+.wrap {
+  border-top: 1px solid rgba(36, 28, 21, 0.10);
+  border-bottom: 1px solid rgba(36, 28, 21, 0.10);
+  overflow: hidden;
+  padding: 20px 0;
+  background: rgba(250, 247, 244, 0.3);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 36px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--mantine-color-dark-1);
+  white-space: nowrap;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--mantine-color-brown-8);
+}
